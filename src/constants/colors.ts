@@ -1,0 +1,16 @@
+export const C = {
+  teal: "#0B7A6E",
+  tealDark: "#096057",
+  tealLight: "#F0FAF9",
+  tealBorder: "#C8EDE9",
+  tealShadow: "rgba(11,122,110,0.22)",
+  orange: "#F59E0B",
+  text: "#0F172A",
+  sub: "#64748B",
+  muted: "#94A3B8",
+  border: "#CBD5E1",
+  inputBg: "#F8FAFC",
+  white: "#ffffff",
+  danger: "#EF4444",
+  success: "#10B981",
+} as const;
